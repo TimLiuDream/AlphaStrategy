@@ -50,17 +50,17 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "PINGPONG",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "SWTCH",
+  "chain": "Solana",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "SHARDS",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "TOWN",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "FST",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -71,6 +71,11 @@
  },
  {
   "symbol": "LN",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "TAKER",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -107,16 +112,6 @@
  {
   "symbol": "PFVS",
   "chain": "Ethereum",
-  "reason": "no_pool"
- },
- {
-  "symbol": "TGT",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "MILK",
-  "chain": "BSC",
   "reason": "no_pool"
  }
 ]
