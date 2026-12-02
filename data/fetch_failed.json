@@ -5,12 +5,32 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "SN3",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "IP",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "FOGO",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
+  "symbol": "Sight",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "OOOO",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "ALLO",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -25,17 +45,17 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "XNAP",
+  "symbol": "SUBHUB",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "BARD",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
   "symbol": "ZKC",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "PINGPONG",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -65,6 +85,11 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "COA",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "TAKER",
   "chain": "BSC",
   "reason": "no_pool"
@@ -75,7 +100,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "BOMB",
+  "symbol": "BOOM",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -91,11 +116,6 @@
  },
  {
   "symbol": "PUNDIAI",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "RESOLV",
   "chain": "BSC",
   "reason": "no_pool"
  },
