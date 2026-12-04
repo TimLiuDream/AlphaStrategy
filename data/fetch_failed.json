@@ -1,11 +1,11 @@
 [
  {
-  "symbol": "KAT",
+  "symbol": "NES",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "SN3",
+  "symbol": "KAT",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -20,17 +20,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "Sight",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "OOOO",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "ALLO",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -45,6 +35,16 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "COMMON",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "XNAP",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "SUBHUB",
   "chain": "BSC",
   "reason": "no_pool"
@@ -55,17 +55,22 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "ZKC",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "SWTCH",
   "chain": "Solana",
   "reason": "no_pool"
  },
  {
+  "symbol": "MIRROR",
+  "chain": "Base",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "SHARDS",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "XLAB",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -85,11 +90,6 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "COA",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "TAKER",
   "chain": "BSC",
   "reason": "no_pool"
@@ -100,7 +100,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "BOOM",
+  "symbol": "BOMB",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -120,6 +120,11 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "RESOLV",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "HOME",
   "chain": "BSC",
   "reason": "no_pool"
@@ -135,13 +140,8 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "TGT",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "MILK",
-  "chain": "BSC",
+  "symbol": "SXT",
+  "chain": "Base",
   "reason": "no_pool"
  }
 ]
