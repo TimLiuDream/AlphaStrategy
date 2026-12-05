@@ -1,6 +1,6 @@
 {
-  "snapshotDate": "2026-12-04",
-  "generatedAt": "2026-12-04T03:08:19.755Z",
+  "snapshotDate": "2026-12-05",
+  "generatedAt": "2026-12-05T10:06:59.030Z",
   "years": [
     2025,
     2026
@@ -21,17 +21,17 @@
     "2025-04-25",
     "2026-11-13"
   ],
-  "dropLagDays": 21,
+  "dropLagDays": 22,
   "totalsUSD": {
-    "instant": 17382.269074208474,
-    "target": 19227.400761894234,
-    "hold": 18874.55108884681,
-    "half": 18117.210081527624
+    "instant": 17379.165748928477,
+    "target": 19691.043815814788,
+    "hold": 19508.80110857435,
+    "half": 18432.783428751427
   },
   "targetHits": 235,
   "lateDataRounds": 317,
   "preOnlyRounds": 0,
-  "refreshedTokens": 362,
+  "refreshedTokens": 374,
   "staleCandleTokens": [
     {
       "symbol": "ASRR",
@@ -42,36 +42,28 @@
       "lastCandle": "2026-11-19"
     },
     {
-      "symbol": "HOME",
-      "lastCandle": "2026-11-26"
-    },
-    {
       "symbol": "SGC",
       "lastCandle": "2026-11-24"
     },
     {
-      "symbol": "F",
-      "lastCandle": "2026-11-19"
-    },
-    {
-      "symbol": "TANSSI",
-      "lastCandle": "2026-11-26"
+      "symbol": "TAKER",
+      "lastCandle": "2026-11-27"
     },
     {
       "symbol": "LN",
       "lastCandle": "2026-11-01"
     },
     {
+      "symbol": "PLAY",
+      "lastCandle": "2026-11-27"
+    },
+    {
       "symbol": "TOWN",
       "lastCandle": "2026-11-21"
     },
     {
-      "symbol": "SHARDS",
-      "lastCandle": "2026-11-22"
-    },
-    {
-      "symbol": "MIRROR",
-      "lastCandle": "2026-11-26"
+      "symbol": "SWTCH",
+      "lastCandle": "2026-11-27"
     },
     {
       "symbol": "SUBHUB",
@@ -80,62 +72,58 @@
     {
       "symbol": "ARIAIP",
       "lastCandle": "2026-11-20"
-    },
-    {
-      "symbol": "OOOO",
-      "lastCandle": "2026-11-24"
     }
   ],
-  "latestCandleDate": "2026-12-04",
-  "top5HoldShare": 0.5153944580832066,
+  "latestCandleDate": "2026-12-05",
+  "top5HoldShare": 0.6135140936333354,
   "top5Hold": [
     {
       "symbol": "BTW",
       "date": "2025-12-22",
-      "valueUSD": 7246.461079999999
+      "valueUSD": 9476.55268
     },
     {
-      "symbol": "EVAA",
-      "date": "2026-04-24",
-      "valueUSD": 676.2932
+      "symbol": "MIRROR",
+      "date": "2025-09-08",
+      "valueUSD": 802.1080000000001
     },
     {
       "symbol": "PIEVERSE",
       "date": "2025-10-29",
-      "valueUSD": 653.5109
-    },
-    {
-      "symbol": "M",
-      "date": "2025-07-03",
-      "valueUSD": 643.2370000000001
+      "valueUSD": 717.8065999999999
     },
     {
       "symbol": "CARV",
       "date": "2026-04-30",
-      "valueUSD": 508.33684999999997
+      "valueUSD": 508.09715
+    },
+    {
+      "symbol": "M",
+      "date": "2025-07-03",
+      "valueUSD": 464.35999999999996
     }
   ],
   "refreshedOnly": {
-    "rounds": 425,
-    "targetHits": 221,
-    "lateDataRounds": 301,
+    "rounds": 436,
+    "targetHits": 227,
+    "lateDataRounds": 307,
     "preOnlyRounds": 0,
     "totalsUSD": {
-      "instant": 16028.515371052383,
-      "target": 18741.262304852055,
-      "hold": 18836.45603598406,
-      "half": 17421.860703518207
+      "instant": 17280.873082096383,
+      "target": 19581.8330612306,
+      "hold": 19502.807097523397,
+      "half": 18380.94008980991
     }
   },
   "firstDayCovered": {
     "criteria": "Successfully refreshed; first candle used is on or after the distribution day and within one day of it; last candle within one day of snapshot",
-    "rounds": 111,
-    "targetHits": 56,
+    "rounds": 115,
+    "targetHits": 58,
     "totalsUSD": {
-      "instant": 4747.712875998064,
-      "target": 5528.217282552462,
-      "hold": 4175.3889018970685,
-      "half": 4458.775888947569
+      "instant": 4951.128420918064,
+      "target": 5763.591556574493,
+      "hold": 2929.2579063474914,
+      "half": 3937.31816363278
     }
   }
 }

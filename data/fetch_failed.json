@@ -1,10 +1,5 @@
 [
  {
-  "symbol": "NES",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "KAT",
   "chain": "BSC",
   "reason": "no_pool"
@@ -20,17 +15,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "OOOO",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "ARIAIP",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "PIGGY",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -50,28 +35,8 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "BARD",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "SWTCH",
   "chain": "Solana",
-  "reason": "no_pool"
- },
- {
-  "symbol": "MIRROR",
-  "chain": "Base",
-  "reason": "no_pool"
- },
- {
-  "symbol": "SHARDS",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "XLAB",
-  "chain": "BSC",
   "reason": "no_pool"
  },
  {
@@ -95,37 +60,12 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "TANSSI",
-  "chain": "Ethereum",
-  "reason": "no_pool"
- },
- {
-  "symbol": "BOMB",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "F",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "SGC",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
   "symbol": "PUNDIAI",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "RESOLV",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "HOME",
   "chain": "BSC",
   "reason": "no_pool"
  },
