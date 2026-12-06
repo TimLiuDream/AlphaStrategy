@@ -5,12 +5,22 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "IP",
+  "symbol": "FOGO",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "FOGO",
+  "symbol": "OOOO",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "PLANCK",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "ALLO",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -35,12 +45,22 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "BARD",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "SWTCH",
   "chain": "Solana",
   "reason": "no_pool"
  },
  {
-  "symbol": "FST",
+  "symbol": "MIRROR",
+  "chain": "Base",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "TOWN",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -55,7 +75,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "TAKER",
+  "symbol": "BOMB",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -70,7 +90,12 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "EDGEN",
+  "symbol": "RESOLV",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "LA",
   "chain": "BSC",
   "reason": "no_pool"
  },
