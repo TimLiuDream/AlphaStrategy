@@ -1,6 +1,21 @@
 [
  {
+  "symbol": "NES",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "KAT",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "WARD",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "KIN",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -15,7 +30,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "PLANCK",
+  "symbol": "TIMI",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -30,7 +45,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "COMMON",
+  "symbol": "TYCOON",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -50,17 +65,22 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "SWTCH",
-  "chain": "Solana",
+  "symbol": "VLR",
+  "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "MIRROR",
-  "chain": "Base",
+  "symbol": "SHARDS",
+  "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "TOWN",
+  "symbol": "XLAB",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "FST",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -75,7 +95,22 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "TAC",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "TANSSI",
+  "chain": "Ethereum",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "BOMB",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "F",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -90,12 +125,12 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "RESOLV",
+  "symbol": "LA",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "LA",
+  "symbol": "EDGEN",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -105,7 +140,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "SXT",
+  "symbol": "RDAC",
   "chain": "Base",
   "reason": "no_pool"
  }
