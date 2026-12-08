@@ -1,6 +1,6 @@
 {
-  "snapshotDate": "2026-12-07",
-  "generatedAt": "2026-12-07T10:34:21.073Z",
+  "snapshotDate": "2026-12-08",
+  "generatedAt": "2026-12-08T12:59:35.877Z",
   "years": [
     2025,
     2026
@@ -21,12 +21,12 @@
     "2025-04-25",
     "2026-11-13"
   ],
-  "dropLagDays": 24,
+  "dropLagDays": 25,
   "totalsUSD": {
-    "instant": 17391.563014028477,
-    "target": 19947.193141336196,
-    "hold": 17740.180451030254,
-    "half": 17554.67173252935
+    "instant": 17392.021302400997,
+    "target": 19925.924158299873,
+    "hold": 17916.327904733807,
+    "half": 17642.974603567385
   },
   "targetHits": 236,
   "lateDataRounds": 317,
@@ -58,18 +58,18 @@
       "lastCandle": "2026-11-20"
     }
   ],
-  "latestCandleDate": "2026-12-07",
-  "top5HoldShare": 0.5407497272353219,
+  "latestCandleDate": "2026-12-08",
+  "top5HoldShare": 0.5354808530527696,
   "top5Hold": [
     {
       "symbol": "BTW",
       "date": "2025-12-22",
-      "valueUSD": 6808.793959999999
+      "valueUSD": 6618.12964
     },
     {
       "symbol": "PIEVERSE",
       "date": "2025-10-29",
-      "valueUSD": 946.77875
+      "valueUSD": 1041.87335
     },
     {
       "symbol": "MIRROR",
@@ -79,35 +79,35 @@
     {
       "symbol": "M",
       "date": "2025-07-03",
-      "valueUSD": 527.4309999999999
+      "valueUSD": 626.1469999999999
     },
     {
       "symbol": "CARV",
       "date": "2026-04-30",
-      "valueUSD": 509.77403
+      "valueUSD": 507.48055999999997
     }
   ],
   "refreshedOnly": {
-    "rounds": 422,
-    "targetHits": 221,
+    "rounds": 425,
+    "targetHits": 224,
     "lateDataRounds": 299,
     "preOnlyRounds": 0,
     "totalsUSD": {
-      "instant": 16881.029593349063,
-      "target": 19709.921650131357,
-      "hold": 17708.36209707245,
-      "half": 17284.14584521074
+      "instant": 16118.941083914176,
+      "target": 18654.747910524224,
+      "hold": 17019.92398869087,
+      "half": 16558.807536302516
     }
   },
   "firstDayCovered": {
     "criteria": "Successfully refreshed; first candle used is on or after the distribution day and within one day of it; last candle within one day of snapshot",
-    "rounds": 107,
-    "targetHits": 56,
+    "rounds": 112,
+    "targetHits": 57,
     "totalsUSD": {
-      "instant": 4522.558393308063,
-      "target": 5581.231940117284,
-      "hold": 3104.1546040839785,
-      "half": 3810.681498696022
+      "instant": 4844.525711418064,
+      "target": 5580.26965497546,
+      "hold": 3211.7731080247604,
+      "half": 4025.3494097214134
     }
   }
 }
