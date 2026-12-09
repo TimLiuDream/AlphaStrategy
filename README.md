@@ -76,7 +76,7 @@ node scripts/run_backtest.js          # 用页面默认参数回测，并重生 
 | 分发记录 | alpha123.uk `/api/historydata`（积分门槛 + 每号数量），按合约地址匹配，覆盖率 99%+ |
 | 价格历史 | GeckoTerminal 公共 API 日线 OHLCV（该币聚合主池，USD） |
 | 首日价 | 分发日起第一根日线的**开盘价**（不取分发日前的 K 线）；◇ = 首根 K 线距分发日 >2 周，◆ = 全部 K 线早于分发日，页面「仅口径可靠轮次」开关可排除两者 |
-| 覆盖 | <!-- COVERAGE:START -->391 个目标标的中 387 个有价格历史（359 个匹配分发记录）<!-- COVERAGE:END -->；抓取失败的标的见 `data/fetch_failed.json`，失败时保留旧 K 线 |
+| 覆盖 | <!-- COVERAGE:START -->392 个目标标的中 388 个有价格历史（359 个匹配分发记录）<!-- COVERAGE:END -->；抓取失败的标的见 `data/fetch_failed.json`，失败时保留旧 K 线 |
 
 ## 已知局限
 
