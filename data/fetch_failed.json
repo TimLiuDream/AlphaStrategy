@@ -20,12 +20,12 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "OOOO",
+  "symbol": "Sight",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "PLANCK",
+  "symbol": "OOOO",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -40,27 +40,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "COMMON",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "XNAP",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "SVSA",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "SUBHUB",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "BARD",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -135,32 +115,12 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "BDXN",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "EDGEN",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
   "symbol": "ASRR",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "NXPC",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "RDAC",
-  "chain": "Base",
-  "reason": "no_pool"
- },
- {
-  "symbol": "MILK",
   "chain": "BSC",
   "reason": "no_pool"
  },
