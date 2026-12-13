@@ -1,6 +1,16 @@
 [
  {
+  "symbol": "NES",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "KAT",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "IP",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -15,27 +25,27 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "TTD",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "ARIAIP",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "COMMON",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "XNAP",
+  "symbol": "SUBHUB",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "SUBHUB",
+  "symbol": "CYPR",
+  "chain": "Base",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "MTP",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "VLR",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -46,6 +56,16 @@
  },
  {
   "symbol": "SHARDS",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "U",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "XLAB",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -65,6 +85,11 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "PLAY",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "LN",
   "chain": "BSC",
   "reason": "no_pool"
@@ -75,12 +100,17 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "TAC",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "TANSSI",
   "chain": "Ethereum",
   "reason": "no_pool"
  },
  {
-  "symbol": "F",
+  "symbol": "BOMB",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -95,22 +125,27 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "HOME",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "LA",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "EDGEN",
+  "symbol": "BDXN",
   "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "PFVS",
+  "chain": "Ethereum",
   "reason": "no_pool"
  },
  {
   "symbol": "NXPC",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "MILK",
   "chain": "BSC",
   "reason": "no_pool"
  }
