@@ -15,11 +15,6 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "WARD",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "KIN",
   "chain": "BSC",
   "reason": "no_pool"
@@ -40,18 +35,38 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "ZKP",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "SSS",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "PLANCK",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "PIGGY",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "SUBHUB",
+  "symbol": "COMMON",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "CYPR",
-  "chain": "Base",
+  "symbol": "XNAP",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "MTP",
+  "chain": "BSC",
   "reason": "no_pool"
  },
  {
@@ -65,12 +80,17 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "SWTCH",
-  "chain": "Solana",
+  "symbol": "MIRROR",
+  "chain": "Base",
   "reason": "no_pool"
  },
  {
   "symbol": "SHARDS",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "U",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -100,6 +120,11 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "BRIC",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "BOMB",
   "chain": "BSC",
   "reason": "no_pool"
@@ -126,11 +151,6 @@
  },
  {
   "symbol": "LA",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "BDXN",
   "chain": "BSC",
   "reason": "no_pool"
  },
