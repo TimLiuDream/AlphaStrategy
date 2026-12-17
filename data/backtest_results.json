@@ -1,6 +1,6 @@
 {
-  "snapshotDate": "2026-12-16",
-  "generatedAt": "2026-12-16T13:40:57.502Z",
+  "snapshotDate": "2026-12-17",
+  "generatedAt": "2026-12-17T08:10:01.243Z",
   "years": [
     2025,
     2026
@@ -21,14 +21,14 @@
     "2025-04-25",
     "2026-11-13"
   ],
-  "dropLagDays": 33,
+  "dropLagDays": 34,
   "totalsUSD": {
-    "instant": 16921.991758801152,
-    "target": 19190.300368261767,
-    "hold": 22924.490445531093,
-    "half": 19912.01610216615
+    "instant": 16896.32863279615,
+    "target": 19477.523958055586,
+    "hold": 21942.396064796394,
+    "half": 19408.137348796285
   },
-  "targetHits": 236,
+  "targetHits": 237,
   "lateDataRounds": 316,
   "preOnlyRounds": 0,
   "refreshedTokens": 360,
@@ -36,10 +36,6 @@
     {
       "symbol": "PFVS",
       "lastCandle": "2026-12-05"
-    },
-    {
-      "symbol": "LA",
-      "lastCandle": "2026-12-04"
     },
     {
       "symbol": "HOME",
@@ -50,12 +46,20 @@
       "lastCandle": "2026-11-24"
     },
     {
+      "symbol": "XO",
+      "lastCandle": "2026-12-09"
+    },
+    {
       "symbol": "LN",
       "lastCandle": "2026-11-01"
     },
     {
       "symbol": "TOWN",
       "lastCandle": "2026-12-04"
+    },
+    {
+      "symbol": "PINGPONG",
+      "lastCandle": "2026-12-09"
     },
     {
       "symbol": "Sight",
@@ -66,56 +70,56 @@
       "lastCandle": "2026-12-06"
     }
   ],
-  "latestCandleDate": "2026-12-16",
-  "top5HoldShare": 0.6685148543830569,
+  "latestCandleDate": "2026-12-17",
+  "top5HoldShare": 0.6542773121770836,
   "top5Hold": [
     {
       "symbol": "BTW",
       "date": "2025-12-22",
-      "valueUSD": 12689.93384
+      "valueUSD": 11846.78384
     },
     {
       "symbol": "PIEVERSE",
       "date": "2025-10-29",
-      "valueUSD": 1200.88625
-    },
-    {
-      "symbol": "M",
-      "date": "2025-07-03",
-      "valueUSD": 528.246
+      "valueUSD": 1119.9824
     },
     {
       "symbol": "CARV",
       "date": "2026-04-30",
-      "valueUSD": 509.64347
+      "valueUSD": 511.74619999999993
+    },
+    {
+      "symbol": "M",
+      "date": "2025-07-03",
+      "valueUSD": 501.535
     },
     {
       "symbol": "CAP",
       "date": "2026-06-26",
-      "valueUSD": 396.652832
+      "valueUSD": 376.36448
     }
   ],
   "refreshedOnly": {
     "rounds": 421,
-    "targetHits": 223,
-    "lateDataRounds": 296,
+    "targetHits": 222,
+    "lateDataRounds": 295,
     "preOnlyRounds": 0,
     "totalsUSD": {
-      "instant": 16343.665022686757,
-      "target": 18906.935442317965,
-      "hold": 22861.482089215446,
-      "half": 19592.048555951125
+      "instant": 16390.308715994506,
+      "target": 19129.41362655029,
+      "hold": 21884.841998321004,
+      "half": 19127.05035715776
     }
   },
   "firstDayCovered": {
     "criteria": "Successfully refreshed; first candle used is on or after the distribution day and within one day of it; last candle within one day of snapshot",
-    "rounds": 111,
-    "targetHits": 55,
+    "rounds": 112,
+    "targetHits": 56,
     "totalsUSD": {
-      "instant": 4774.849102500064,
-      "target": 5485.525168888992,
-      "hold": 3109.9939126471795,
-      "half": 3939.646507573621
+      "instant": 4794.830955450065,
+      "target": 5669.094031357821,
+      "hold": 3067.19416102802,
+      "half": 3928.2125582390427
     }
   }
 }
