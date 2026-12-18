@@ -1,6 +1,16 @@
 [
  {
+  "symbol": "NES",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "KAT",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "SN3",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -25,12 +35,22 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "TIMI",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "ZKP",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
   "symbol": "SSS",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "TYCOON",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -45,12 +65,12 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "XNAP",
+  "symbol": "SVSA",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "MTP",
+  "symbol": "SUBHUB",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -60,13 +80,8 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "PINGPONG",
+  "symbol": "SHARDS",
   "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "MIRROR",
-  "chain": "Base",
   "reason": "no_pool"
  },
  {
@@ -95,17 +110,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "YALA",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "UPTOP",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "TAC",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -116,16 +121,6 @@
  },
  {
   "symbol": "BOOM",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "XO",
-  "chain": "Sui",
-  "reason": "no_pool"
- },
- {
-  "symbol": "BRIC",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -150,6 +145,11 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "SOPH",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "PFVS",
   "chain": "Ethereum",
   "reason": "no_pool"
@@ -157,6 +157,16 @@
  {
   "symbol": "TGT",
   "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "NXPC",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "SXT",
+  "chain": "Base",
   "reason": "no_pool"
  },
  {

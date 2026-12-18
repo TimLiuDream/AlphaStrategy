@@ -1,6 +1,6 @@
 {
-  "snapshotDate": "2026-12-17",
-  "generatedAt": "2026-12-17T08:10:01.243Z",
+  "snapshotDate": "2026-12-18",
+  "generatedAt": "2026-12-18T07:33:27.785Z",
   "years": [
     2025,
     2026
@@ -21,17 +21,17 @@
     "2025-04-25",
     "2026-11-13"
   ],
-  "dropLagDays": 34,
+  "dropLagDays": 35,
   "totalsUSD": {
-    "instant": 16896.32863279615,
-    "target": 19477.523958055586,
-    "hold": 21942.396064796394,
-    "half": 19408.137348796285
+    "instant": 16973.932043164157,
+    "target": 19446.48097595014,
+    "hold": 22140.4421703899,
+    "half": 19545.962106777017
   },
   "targetHits": 237,
   "lateDataRounds": 316,
   "preOnlyRounds": 0,
-  "refreshedTokens": 360,
+  "refreshedTokens": 358,
   "staleCandleTokens": [
     {
       "symbol": "PFVS",
@@ -46,8 +46,8 @@
       "lastCandle": "2026-11-24"
     },
     {
-      "symbol": "XO",
-      "lastCandle": "2026-12-09"
+      "symbol": "UPTOP",
+      "lastCandle": "2026-12-10"
     },
     {
       "symbol": "LN",
@@ -58,8 +58,8 @@
       "lastCandle": "2026-12-04"
     },
     {
-      "symbol": "PINGPONG",
-      "lastCandle": "2026-12-09"
+      "symbol": "PIGGY",
+      "lastCandle": "2026-12-10"
     },
     {
       "symbol": "Sight",
@@ -70,56 +70,56 @@
       "lastCandle": "2026-12-06"
     }
   ],
-  "latestCandleDate": "2026-12-17",
-  "top5HoldShare": 0.6542773121770836,
+  "latestCandleDate": "2026-12-18",
+  "top5HoldShare": 0.6384412741722164,
   "top5Hold": [
     {
       "symbol": "BTW",
       "date": "2025-12-22",
-      "valueUSD": 11846.78384
+      "valueUSD": 11709.21388
     },
     {
       "symbol": "PIEVERSE",
       "date": "2025-10-29",
-      "valueUSD": 1119.9824
-    },
-    {
-      "symbol": "CARV",
-      "date": "2026-04-30",
-      "valueUSD": 511.74619999999993
+      "valueUSD": 1028.6924000000001
     },
     {
       "symbol": "M",
       "date": "2025-07-03",
-      "valueUSD": 501.535
+      "valueUSD": 557.588
     },
     {
-      "symbol": "CAP",
-      "date": "2026-06-26",
-      "valueUSD": 376.36448
+      "symbol": "CARV",
+      "date": "2026-04-30",
+      "valueUSD": 508.84583
+    },
+    {
+      "symbol": "UB",
+      "date": "2025-09-12",
+      "valueUSD": 331.032
     }
   ],
   "refreshedOnly": {
-    "rounds": 421,
-    "targetHits": 222,
-    "lateDataRounds": 295,
+    "rounds": 420,
+    "targetHits": 226,
+    "lateDataRounds": 296,
     "preOnlyRounds": 0,
     "totalsUSD": {
-      "instant": 16390.308715994506,
-      "target": 19129.41362655029,
-      "hold": 21884.841998321004,
-      "half": 19127.05035715776
+      "instant": 16285.30064044088,
+      "target": 19063.833131922576,
+      "hold": 22059.34896389355,
+      "half": 19161.824802167204
     }
   },
   "firstDayCovered": {
     "criteria": "Successfully refreshed; first candle used is on or after the distribution day and within one day of it; last candle within one day of snapshot",
-    "rounds": 112,
-    "targetHits": 56,
+    "rounds": 110,
+    "targetHits": 58,
     "totalsUSD": {
-      "instant": 4794.830955450065,
-      "target": 5669.094031357821,
-      "hold": 3067.19416102802,
-      "half": 3928.2125582390427
+      "instant": 4633.770474379264,
+      "target": 5658.537562529109,
+      "hold": 3026.1675637476583,
+      "half": 3827.219019063462
     }
   }
 }
