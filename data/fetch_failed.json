@@ -5,7 +5,17 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "SN3",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "IP",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "KIN",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -20,12 +30,17 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "TIMI",
+  "symbol": "OOOO",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
   "symbol": "ZKP",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "ARIAIP",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -50,42 +65,17 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "SUBHUB",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "BARD",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "VLR",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "MIRROR",
-  "chain": "Base",
+  "symbol": "SWTCH",
+  "chain": "Solana",
   "reason": "no_pool"
  },
  {
   "symbol": "SHARDS",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "U",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "TOWN",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "FST",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -100,7 +90,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "YALA",
+  "symbol": "TAKER",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -130,17 +120,12 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "RESOLV",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "HOME",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "SOPH",
+  "symbol": "EDGEN",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -151,6 +136,11 @@
  },
  {
   "symbol": "TGT",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "NXPC",
   "chain": "BSC",
   "reason": "no_pool"
  },
