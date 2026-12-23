@@ -10,11 +10,6 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "KIN",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "FOGO",
   "chain": "BSC",
   "reason": "no_pool"
@@ -25,22 +20,17 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "OOOO",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "ZKP",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "ARIAIP",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "TYCOON",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "PIGGY",
+  "symbol": "COMMON",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -50,7 +40,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "SVSA",
+  "symbol": "SUBHUB",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -60,18 +50,18 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "MTP",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "BARD",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "VLR",
+  "symbol": "ZKC",
   "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "MIRROR",
-  "chain": "Base",
   "reason": "no_pool"
  },
  {
@@ -86,6 +76,11 @@
  },
  {
   "symbol": "LN",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "YALA",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -105,17 +100,12 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "SGC",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "PUNDIAI",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "SOPH",
+  "symbol": "ASRR",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -135,7 +125,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "MILK",
+  "symbol": "EPT",
   "chain": "BSC",
   "reason": "no_pool"
  }
