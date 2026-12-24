@@ -10,12 +10,22 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "FOGO",
+  "symbol": "SN3",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "Sight",
+  "symbol": "WARD",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "KIN",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "FOGO",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -26,6 +36,11 @@
  },
  {
   "symbol": "ZKP",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "SSS",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -45,12 +60,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "CYPR",
-  "chain": "Base",
-  "reason": "no_pool"
- },
- {
-  "symbol": "MTP",
+  "symbol": "KLINK",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -60,12 +70,27 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "VLR",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "ZKC",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
+  "symbol": "SWTCH",
+  "chain": "Solana",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "TOWN",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "FST",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -80,22 +105,17 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "YALA",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "TANSSI",
   "chain": "Ethereum",
   "reason": "no_pool"
  },
  {
-  "symbol": "MORE",
+  "symbol": "BOMB",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "BOMB",
+  "symbol": "SGC",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -105,7 +125,17 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "BDXN",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "ASRR",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "SOPH",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -122,6 +152,11 @@
  {
   "symbol": "SXT",
   "chain": "Base",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "MILK",
+  "chain": "BSC",
   "reason": "no_pool"
  },
  {
