@@ -1,6 +1,6 @@
 {
-  "snapshotDate": "2026-12-24",
-  "generatedAt": "2026-12-24T08:21:15.217Z",
+  "snapshotDate": "2026-12-25",
+  "generatedAt": "2026-12-25T08:33:26.494Z",
   "years": [
     2025,
     2026
@@ -21,17 +21,17 @@
     "2025-04-25",
     "2026-11-13"
   ],
-  "dropLagDays": 41,
+  "dropLagDays": 42,
   "totalsUSD": {
     "instant": 16950.573959559933,
-    "target": 19451.515346530654,
-    "hold": 19962.798704259592,
-    "half": 18445.461331909763
+    "target": 19465.611205309542,
+    "hold": 19925.257791776476,
+    "half": 18426.690875668224
   },
   "targetHits": 242,
   "lateDataRounds": 316,
   "preOnlyRounds": 0,
-  "refreshedTokens": 360,
+  "refreshedTokens": 366,
   "staleCandleTokens": [
     {
       "symbol": "SXT",
@@ -54,6 +54,10 @@
       "lastCandle": "2026-12-12"
     },
     {
+      "symbol": "ECHO",
+      "lastCandle": "2026-12-17"
+    },
+    {
       "symbol": "UPTOP",
       "lastCandle": "2026-12-10"
     },
@@ -62,16 +66,20 @@
       "lastCandle": "2026-11-01"
     },
     {
-      "symbol": "TOWN",
-      "lastCandle": "2026-12-04"
+      "symbol": "BARD",
+      "lastCandle": "2026-12-17"
+    },
+    {
+      "symbol": "XNAP",
+      "lastCandle": "2026-12-17"
     },
     {
       "symbol": "ZKP",
       "lastCandle": "2026-12-15"
     }
   ],
-  "latestCandleDate": "2026-12-24",
-  "top5HoldShare": 0.6113445108974586,
+  "latestCandleDate": "2026-12-25",
+  "top5HoldShare": 0.6007446939502202,
   "top5Hold": [
     {
       "symbol": "MIRROR",
@@ -81,45 +89,45 @@
     {
       "symbol": "BTW",
       "date": "2025-12-22",
-      "valueUSD": 3274.82308
+      "valueUSD": 3021.4669440000002
     },
     {
       "symbol": "PIEVERSE",
       "date": "2025-10-29",
-      "valueUSD": 1030.4697500000002
+      "valueUSD": 1026.8385500000002
     },
     {
       "symbol": "CARV",
       "date": "2026-04-30",
-      "valueUSD": 508.85857999999996
+      "valueUSD": 511.96040000000005
     },
     {
       "symbol": "M",
       "date": "2025-07-03",
-      "valueUSD": 490.024
+      "valueUSD": 509.75499999999994
     }
   ],
   "refreshedOnly": {
-    "rounds": 423,
-    "targetHits": 230,
-    "lateDataRounds": 300,
+    "rounds": 428,
+    "targetHits": 231,
+    "lateDataRounds": 304,
     "preOnlyRounds": 0,
     "totalsUSD": {
-      "instant": 16291.716799613076,
-      "target": 19147.47259757993,
-      "hold": 19926.910773334122,
-      "half": 18098.73878647359
+      "instant": 16315.327592418085,
+      "target": 19056.22033360483,
+      "hold": 19889.268862619927,
+      "half": 18091.598227519033
     }
   },
   "firstDayCovered": {
     "criteria": "Successfully refreshed; first candle used is on or after the distribution day and within one day of it; last candle within one day of snapshot",
-    "rounds": 109,
-    "targetHits": 58,
+    "rounds": 110,
+    "targetHits": 57,
     "totalsUSD": {
-      "instant": 4546.332375768064,
-      "target": 5763.381046989364,
-      "hold": 2850.08291377421,
-      "half": 3695.4826447711375
+      "instant": 4571.412486168064,
+      "target": 5670.522914870462,
+      "hold": 2919.7819345168086,
+      "half": 3742.847210342438
     }
   }
 }
