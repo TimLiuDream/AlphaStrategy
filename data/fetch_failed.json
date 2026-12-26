@@ -20,11 +20,6 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "OOOO",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
   "symbol": "ZKP",
   "chain": "BSC",
   "reason": "no_pool"
@@ -45,8 +40,8 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "BARD",
-  "chain": "BSC",
+  "symbol": "CYPR",
+  "chain": "Base",
   "reason": "no_pool"
  },
  {
@@ -55,17 +50,7 @@
   "reason": "no_pool"
  },
  {
-  "symbol": "SWTCH",
-  "chain": "Solana",
-  "reason": "no_pool"
- },
- {
   "symbol": "U",
-  "chain": "BSC",
-  "reason": "no_pool"
- },
- {
-  "symbol": "FST",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -80,17 +65,27 @@
   "reason": "no_pool"
  },
  {
+  "symbol": "UPTOP",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
   "symbol": "TANSSI",
   "chain": "Ethereum",
   "reason": "no_pool"
  },
  {
-  "symbol": "MORE",
+  "symbol": "BRIC",
   "chain": "BSC",
   "reason": "no_pool"
  },
  {
-  "symbol": "BRIC",
+  "symbol": "BOMB",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "F",
   "chain": "BSC",
   "reason": "no_pool"
  },
@@ -111,6 +106,11 @@
  },
  {
   "symbol": "ASRR",
+  "chain": "BSC",
+  "reason": "no_pool"
+ },
+ {
+  "symbol": "SOPH",
   "chain": "BSC",
   "reason": "no_pool"
  },

@@ -1,6 +1,6 @@
 {
-  "snapshotDate": "2026-12-25",
-  "generatedAt": "2026-12-25T08:33:26.494Z",
+  "snapshotDate": "2026-12-26",
+  "generatedAt": "2026-12-26T08:17:03.207Z",
   "years": [
     2025,
     2026
@@ -21,14 +21,14 @@
     "2025-04-25",
     "2026-11-13"
   ],
-  "dropLagDays": 42,
+  "dropLagDays": 43,
   "totalsUSD": {
-    "instant": 16950.573959559933,
-    "target": 19465.611205309542,
-    "hold": 19925.257791776476,
-    "half": 18426.690875668224
+    "instant": 16949.064636744934,
+    "target": 19511.105276242688,
+    "hold": 19595.642639200258,
+    "half": 18261.12863797262
   },
-  "targetHits": 242,
+  "targetHits": 244,
   "lateDataRounds": 316,
   "preOnlyRounds": 0,
   "refreshedTokens": 366,
@@ -38,8 +38,8 @@
       "lastCandle": "2026-12-16"
     },
     {
-      "symbol": "TGT",
-      "lastCandle": "2026-12-12"
+      "symbol": "NXPC",
+      "lastCandle": "2026-12-18"
     },
     {
       "symbol": "PFVS",
@@ -48,10 +48,6 @@
     {
       "symbol": "ASRR",
       "lastCandle": "2026-12-15"
-    },
-    {
-      "symbol": "EDGEN",
-      "lastCandle": "2026-12-12"
     },
     {
       "symbol": "ECHO",
@@ -66,8 +62,8 @@
       "lastCandle": "2026-11-01"
     },
     {
-      "symbol": "BARD",
-      "lastCandle": "2026-12-17"
+      "symbol": "ZKC",
+      "lastCandle": "2026-12-18"
     },
     {
       "symbol": "XNAP",
@@ -78,8 +74,8 @@
       "lastCandle": "2026-12-15"
     }
   ],
-  "latestCandleDate": "2026-12-25",
-  "top5HoldShare": 0.6007446939502202,
+  "latestCandleDate": "2026-12-26",
+  "top5HoldShare": 0.6022655377676176,
   "top5Hold": [
     {
       "symbol": "MIRROR",
@@ -89,45 +85,45 @@
     {
       "symbol": "BTW",
       "date": "2025-12-22",
-      "valueUSD": 3021.4669440000002
+      "valueUSD": 2852.624952
     },
     {
       "symbol": "PIEVERSE",
       "date": "2025-10-29",
-      "valueUSD": 1026.8385500000002
+      "valueUSD": 1036.9136
     },
     {
       "symbol": "CARV",
       "date": "2026-04-30",
-      "valueUSD": 511.96040000000005
+      "valueUSD": 511.36369999999994
     },
     {
       "symbol": "M",
       "date": "2025-07-03",
-      "valueUSD": 509.75499999999994
+      "valueUSD": 500.90599999999995
     }
   ],
   "refreshedOnly": {
     "rounds": 428,
-    "targetHits": 231,
-    "lateDataRounds": 304,
+    "targetHits": 233,
+    "lateDataRounds": 301,
     "preOnlyRounds": 0,
     "totalsUSD": {
-      "instant": 16315.327592418085,
-      "target": 19056.22033360483,
-      "hold": 19889.268862619927,
-      "half": 18091.598227519033
+      "instant": 16438.18243973716,
+      "target": 19014.84867406512,
+      "hold": 19556.602175045708,
+      "half": 17986.692307391455
     }
   },
   "firstDayCovered": {
     "criteria": "Successfully refreshed; first candle used is on or after the distribution day and within one day of it; last candle within one day of snapshot",
-    "rounds": 110,
-    "targetHits": 57,
+    "rounds": 113,
+    "targetHits": 58,
     "totalsUSD": {
-      "instant": 4571.412486168064,
-      "target": 5670.522914870462,
-      "hold": 2919.7819345168086,
-      "half": 3742.847210342438
+      "instant": 4920.350495853064,
+      "target": 5676.263826553929,
+      "hold": 2895.0016027957304,
+      "half": 3904.851049324396
     }
   }
 }
