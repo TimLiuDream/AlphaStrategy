@@ -1,6 +1,6 @@
 {
-  "snapshotDate": "2026-12-29",
-  "generatedAt": "2026-12-29T09:21:29.439Z",
+  "snapshotDate": "2026-12-30",
+  "generatedAt": "2026-12-30T08:46:43.835Z",
   "years": [
     2025,
     2026
@@ -21,17 +21,17 @@
     "2025-04-25",
     "2026-11-13"
   ],
-  "dropLagDays": 46,
+  "dropLagDays": 47,
   "totalsUSD": {
     "instant": 17044.936364811336,
-    "target": 19503.30437541864,
-    "hold": 20881.628283663307,
-    "half": 18952.05732423732
+    "target": 19505.827513828088,
+    "hold": 20742.469774156056,
+    "half": 18882.478069483706
   },
-  "targetHits": 243,
+  "targetHits": 242,
   "lateDataRounds": 315,
   "preOnlyRounds": 0,
-  "refreshedTokens": 360,
+  "refreshedTokens": 359,
   "staleCandleTokens": [
     {
       "symbol": "NXPC",
@@ -62,6 +62,10 @@
       "lastCandle": "2026-11-01"
     },
     {
+      "symbol": "MIRROR",
+      "lastCandle": "2026-12-22"
+    },
+    {
       "symbol": "XNAP",
       "lastCandle": "2026-12-17"
     },
@@ -70,8 +74,8 @@
       "lastCandle": "2026-12-15"
     }
   ],
-  "latestCandleDate": "2026-12-29",
-  "top5HoldShare": 0.5607998082774805,
+  "latestCandleDate": "2026-12-30",
+  "top5HoldShare": 0.5787141666686315,
   "top5Hold": [
     {
       "symbol": "MIRROR",
@@ -79,47 +83,47 @@
       "valueUSD": 6899.972
     },
     {
+      "symbol": "MAGMA",
+      "date": "2026-03-06",
+      "valueUSD": 1447.4328
+    },
+    {
       "symbol": "BTW",
       "date": "2025-12-22",
-      "valueUSD": 1788.900488
+      "valueUSD": 1341.64876
     },
     {
       "symbol": "PIEVERSE",
       "date": "2025-10-29",
-      "valueUSD": 1155.87365
+      "valueUSD": 1184.12255
     },
     {
-      "symbol": "SAHARA",
-      "date": "2025-06-26",
-      "valueUSD": 1001.0699999999998
-    },
-    {
-      "symbol": "X",
-      "date": "2025-08-07",
-      "valueUSD": 864.597
+      "symbol": "MAGMA",
+      "date": "2025-12-16",
+      "valueUSD": 1130.785
     }
   ],
   "refreshedOnly": {
-    "rounds": 422,
-    "targetHits": 228,
-    "lateDataRounds": 299,
+    "rounds": 423,
+    "targetHits": 226,
+    "lateDataRounds": 300,
     "preOnlyRounds": 0,
     "totalsUSD": {
-      "instant": 16274.439915199766,
-      "target": 18803.647652394484,
-      "hold": 20828.82568792401,
-      "half": 18541.082801561883
+      "instant": 16124.867141543786,
+      "target": 18629.251677334978,
+      "hold": 13728.230754826507,
+      "half": 14915.973948185143
     }
   },
   "firstDayCovered": {
     "criteria": "Successfully refreshed; first candle used is on or after the distribution day and within one day of it; last candle within one day of snapshot",
-    "rounds": 111,
-    "targetHits": 58,
+    "rounds": 112,
+    "targetHits": 57,
     "totalsUSD": {
-      "instant": 4935.294819393063,
-      "target": 5665.529021320001,
-      "hold": 3871.200299777899,
-      "half": 4400.472559585483
+      "instant": 4696.344237285064,
+      "target": 5304.662259475282,
+      "hold": 2832.0115275102303,
+      "half": 3761.377882397648
     }
   }
 }
