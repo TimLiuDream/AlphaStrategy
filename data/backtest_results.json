@@ -1,6 +1,6 @@
 {
-  "snapshotDate": "2026-12-31",
-  "generatedAt": "2026-12-31T08:50:30.660Z",
+  "snapshotDate": "2027-01-01",
+  "generatedAt": "2027-01-01T09:16:42.833Z",
   "years": [
     2025,
     2026
@@ -21,29 +21,21 @@
     "2025-04-25",
     "2026-11-13"
   ],
-  "dropLagDays": 48,
+  "dropLagDays": 49,
   "totalsUSD": {
-    "instant": 17044.342760811334,
-    "target": 19520.679588296625,
-    "hold": 21292.089096043142,
-    "half": 19156.990928427207
+    "instant": 17044.345918911335,
+    "target": 19614.885167056214,
+    "hold": 12898.31475098139,
+    "half": 14960.105334946356
   },
-  "targetHits": 243,
+  "targetHits": 244,
   "lateDataRounds": 315,
   "preOnlyRounds": 0,
-  "refreshedTokens": 361,
+  "refreshedTokens": 366,
   "staleCandleTokens": [
-    {
-      "symbol": "NXPC",
-      "lastCandle": "2026-12-18"
-    },
     {
       "symbol": "PFVS",
       "lastCandle": "2026-12-05"
-    },
-    {
-      "symbol": "ASRR",
-      "lastCandle": "2026-12-15"
     },
     {
       "symbol": "LA",
@@ -66,68 +58,68 @@
       "lastCandle": "2026-11-01"
     },
     {
-      "symbol": "MIRROR",
-      "lastCandle": "2026-12-22"
-    },
-    {
       "symbol": "XNAP",
       "lastCandle": "2026-12-17"
     },
     {
       "symbol": "ZKP",
       "lastCandle": "2026-12-15"
+    },
+    {
+      "symbol": "IP",
+      "lastCandle": "2026-12-24"
     }
   ],
-  "latestCandleDate": "2026-12-31",
-  "top5HoldShare": 0.5560034658224321,
+  "latestCandleDate": "2027-01-01",
+  "top5HoldShare": 0.34338761330529655,
   "top5Hold": [
     {
-      "symbol": "MIRROR",
-      "date": "2025-09-08",
-      "valueUSD": 6899.972
-    },
-    {
-      "symbol": "MAGMA",
-      "date": "2026-03-06",
-      "valueUSD": 1546.0056
-    },
-    {
-      "symbol": "MAGMA",
-      "date": "2025-12-16",
-      "valueUSD": 1207.795
+      "symbol": "PIEVERSE",
+      "date": "2025-10-29",
+      "valueUSD": 1063.15565
     },
     {
       "symbol": "BTW",
       "date": "2025-12-22",
-      "valueUSD": 1120.040032
+      "valueUSD": 960.814768
     },
     {
-      "symbol": "PIEVERSE",
-      "date": "2025-10-29",
-      "valueUSD": 1064.6627
+      "symbol": "MAGMA",
+      "date": "2026-03-06",
+      "valueUSD": 869.1896
+    },
+    {
+      "symbol": "X",
+      "date": "2025-08-07",
+      "valueUSD": 856.929
+    },
+    {
+      "symbol": "MAGMA",
+      "date": "2025-12-16",
+      "valueUSD": 679.0325
     }
   ],
   "refreshedOnly": {
-    "rounds": 424,
-    "targetHits": 229,
-    "lateDataRounds": 299,
+    "rounds": 429,
+    "targetHits": 233,
+    "lateDataRounds": 302,
     "preOnlyRounds": 0,
     "totalsUSD": {
-      "instant": 16181.038346239056,
-      "target": 19007.650277812863,
-      "hold": 21233.814057101692,
-      "half": 18696.82620167034
+      "instant": 16464.704599541557,
+      "target": 19225.706837210644,
+      "hold": 12875.22644220214,
+      "half": 14659.240520871841
     }
   },
   "firstDayCovered": {
     "criteria": "Successfully refreshed; first candle used is on or after the distribution day and within one day of it; last candle within one day of snapshot",
-    "rounds": 111,
-    "targetHits": 58,
+    "rounds": 115,
+    "targetHits": 61,
     "totalsUSD": {
-      "instant": 4811.044156593064,
-      "target": 5665.373107247261,
-      "hold": 2829.7988788367607,
-      "half": 3817.646517714911
+      "instant": 4954.8528339642635,
+      "target": 5922.634244061481,
+      "hold": 2811.023833388829,
+      "half": 3880.0633336765477
     }
   }
 }
